@@ -1,196 +1,170 @@
-
-<!DOCTYPE html>
-<html lang="fa" dir="rtl">
+<!DOCTYPE html><html lang="fa" dir="rtl">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>SUPER ALI</title>
-
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SUPER ALI | سایت رسمی</title>
 <style>
 *{box-sizing:border-box}
 body{
- margin:0;
- background:#080d20;
- color:white;
- font-family:Tahoma,Arial;
- text-align:center;
+margin:0;
+font-family:Tahoma,sans-serif;
+color:white;
+background:linear-gradient(135deg,#06134d,#092c91,#310b72);
 }
 header{
- padding:35px 15px;
- background:linear-gradient(135deg,#102d70,#087cba);
+background:#06113beF;
+padding:18px;
+position:sticky;
+top:0;
+z-index:5;
+border-bottom:2px solid #16cfff;
 }
-h1{
- font-size:42px;
- color:#ffdc27;
- margin:10px;
+nav{
+max-width:1100px;
+margin:auto;
+display:flex;
+justify-content:space-between;
+align-items:center;
+flex-wrap:wrap;
+gap:15px;
 }
-nav{padding:18px}
-button{
- background:#ffdb27;
- color:#10152c;
- border:0;
- padding:13px 23px;
- border-radius:12px;
- font-size:16px;
- font-weight:bold;
- cursor:pointer;
- margin:5px;
+.logo{font-size:30px;font-weight:bold;color:white}
+.logo span{color:#ffd52a}
+nav a{color:white;text-decoration:none;font-size:14px}
+nav a:hover{color:#ffd52a}
+.container{max-width:1100px;margin:auto;padding:20px}
+.hero{
+border:3px solid #16cfff;
+border-radius:22px;
+overflow:hidden;
+box-shadow:0 10px 35px #0008;
 }
-section{
- margin:20px auto;
- padding:25px 18px;
- max-width:750px;
- background:#131e3b;
- border:1px solid #263d70;
- border-radius:18px;
+.hero img{width:100%;display:block}
+h2{
+color:#ffdc35;
+text-align:center;
+margin-top:40px;
 }
-h2{color:#ffdc27}
-p{line-height:2}
-.timer{
- display:flex;
- justify-content:center;
- gap:12px;
- flex-wrap:wrap;
- direction:rtl;
+.card{
+background:linear-gradient(135deg,#102b82,#32116b);
+border:1px solid #22cfff;
+border-radius:20px;
+padding:22px;
+margin-top:20px;
+line-height:2.2;
 }
-.time{
- background:#07142f;
- padding:15px;
- border-radius:12px;
- min-width:75px;
+.features{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:12px;
 }
-.number{
- font-size:30px;
- color:#ffdb27;
- font-weight:bold;
+.feature{
+background:#091b58;
+border:1px solid #168fff;
+border-radius:16px;
+padding:18px 8px;
+text-align:center;
+font-weight:bold;
 }
-.hidden{display:none}
+.feature span{display:block;font-size:30px}
+.gallery{
+display:grid;
+grid-template-columns:repeat(2,1fr);
+gap:15px;
+}
+.gallery img{
+width:100%;
+height:220px;
+object-fit:cover;
+border:3px solid white;
+border-radius:15px;
+box-shadow:0 7px 20px #0008;
+}
+.download{
+text-align:center;
+padding:30px 15px;
+margin:40px auto;
+background:linear-gradient(120deg,#00d84c,#aaff27);
+border:3px solid white;
+border-radius:25px;
+color:#062d15;
+max-width:600px;
+}
+.download h2{color:#062d15;margin-top:0}
+.download a{
+display:inline-block;
+background:#071b63;
+color:white;
+padding:17px 35px;
+border-radius:15px;
+text-decoration:none;
+font-size:20px;
+font-weight:bold;
+}
+.download a:hover{background:#1745bd}
 footer{
- padding:30px;
- color:#aab8d5;
+text-align:center;
+padding:25px;
+background:#050d30;
+border-top:1px solid #ffffff44;
+font-size:13px;
+}
+@media(max-width:650px){
+.features{grid-template-columns:repeat(2,1fr)}
+.gallery{grid-template-columns:repeat(2,1fr)}
+.gallery img{height:140px}
+.logo{font-size:23px}
+nav a{font-size:12px}
 }
 </style>
 </head>
-
-<body>
-
-<header>
-<h1>SUPER ALI</h1>
-<p>ماجراجویی بزرگ علی از اینجا شروع می‌شود!</p>
-</header>
-
+<body><header>
 <nav>
-<button onclick="showAbout()">درباره بازی</button>
-<button onclick="showHome()">صفحه اصلی</button>
-</nav>
-
-<main id="home">
-
-<section>
-<h2>🔥 به زودی!</h2>
-<p>قهرمان آلی‌لند در راه است...</p>
-<h2>شمارش معکوس انتشار</h2>
-
-<div class="timer">
- <div class="time"><div class="number" id="days">20</div>روز</div>
- <div class="time"><div class="number" id="hours">00</div>ساعت</div>
- <div class="time"><div class="number" id="minutes">00</div>دقیقه</div>
- <div class="time"><div class="number" id="seconds">00</div>ثانیه</div>
+<div class="logo">🎮 SUPER <span>ALI</span></div>
+<div>
+<a href="#home">صفحه اصلی</a> |
+<a href="#about">معرفی بازی</a> |
+<a href="#gallery">تصاویر</a> |
+<a href="#download">دانلود</a>
 </div>
-</section>
-
-<section>
-<h2>🎮 SUPER ALI</h2>
-<p>یک ماجراجویی هیجان‌انگیز با قهرمانی به نام علی!</p>
-</section>
-
-</main>
-
-<main id="about" class="hidden">
-
-<section>
-<h2>📖 داستان SUPER ALI</h2>
-<p>
-در سرزمینی زیبا به نام آلی‌لند، ناگهان موجودات تاریکی
-ظاهر می‌شوند و آرامش شهر را از بین می‌برند.
-</p>
-<p>
-علی، قهرمان شجاع داستان، تصمیم می‌گیرد سرزمینش را نجات دهد.
-او باید از جنگل‌های اسرارآمیز، کوهستان‌های خطرناک
-و قلعه تاریکی عبور کند.
-</p>
-<p>
-در این مسیر سکه جمع می‌کند، از موانع می‌پرد
-و با غول تاریکی روبه‌رو می‌شود.
-آیا علی می‌تواند قهرمان آلی‌لند شود؟
-</p>
-</section>
-
-<section>
-<h2>⚡ سبک بازی</h2>
-<p>ماجراجویی، سکوبازی، پرش و عبور از مراحل هیجان‌انگیز</p>
-<p>گرافیک دوبعدی رنگارنگ و محیط‌های متنوع</p>
-</section>
-
-<section>
-<h2>👾 موجودات بازی</h2>
-<p>🟢 اسلایم سبز: موجود کوچک و سریع</p>
-<p>🪨 هیولای سنگی: دشمن قدرتمند کوهستان</p>
-<p>🤖 ربات نگهبان: محافظ مسیرهای مخفی</p>
-<p>👹 غول تاریکی: رئیس نهایی بازی</p>
-</section>
-
-<section>
-<h2>🦸 قهرمان بازی</h2>
-<p>علی؛ قهرمانی شجاع که برای نجات آلی‌لند تلاش می‌کند.</p>
-</section>
-
-</main>
-
-<footer>
-سازنده: طاها آقایی<br>
-© 2026 SUPER ALI
-</footer>
-
-<script>
-function showAbout(){
- document.getElementById("home").classList.add("hidden");
- document.getElementById("about").classList.remove("hidden");
- window.scrollTo(0,0);
-}
-function showHome(){
- document.getElementById("about").classList.add("hidden");
- document.getElementById("home").classList.remove("hidden");
- window.scrollTo(0,0);
-}
-
-// شمارش معکوس ۲۰ روزه
-const endDate = new Date();
-endDate.setDate(endDate.getDate()+20);
-
-function updateTimer(){
- const diff=endDate.getTime()-Date.now();
-
- if(diff<=0){
-  document.querySelector(".timer").innerHTML="🔥 زمان انتشار فرا رسید!";
-  return;
- }
-
- document.getElementById("days").textContent=
- Math.floor(diff/86400000);
-
- document.getElementById("hours").textContent=
- Math.floor(diff%86400000/3600000);
-
- document.getElementById("minutes").textContent=
- Math.floor(diff%3600000/60000);
-
- document.getElementById("seconds").textContent=
- Math.floor(diff%60000/1000);
-}
-updateTimer();
-setInterval(updateTimer,1000);
-</script>
-
-</body>
+</nav>
+</header><main class="container" id="home"><div class="hero">
+<img src="assets/hero.png" alt="SUPER ALI">
+</div><section id="about">
+<h2>👑 درباره بازی</h2>
+<div class="card">
+<h3>به دنیای SUPER ALI خوش آمدید!</h3>
+سوپر علی یک بازی ماجراجویی دوبعدی و هیجان‌انگیز است.
+در این بازی باید از موانع عبور کنید، سکه جمع کنید،
+با دشمنان مبارزه کنید و مراحل مختلف را پشت سر بگذارید.
+<br>
+آماده یک ماجراجویی بزرگ هستید؟
+</div>
+</section><section>
+<h2>⭐ ویژگی‌های بازی</h2>
+<div class="features">
+<div class="feature"><span>🎮</span>گیم‌پلی ساده</div>
+<div class="feature"><span>⭐</span>مراحل متنوع</div>
+<div class="feature"><span>🪙</span>جمع‌آوری سکه</div>
+<div class="feature"><span>⚡</span>اجرای سریع</div>
+</div>
+</section><section id="gallery">
+<h2>📸 تصاویر بازی</h2>
+<div class="gallery">
+<img src="assets/gallery-jungle.webp" alt="جنگل">
+<img src="assets/gallery-castle.webp" alt="قلعه">
+<img src="assets/gallery-cave.webp" alt="غار">
+<img src="assets/gallery-boss.webp" alt="غول آخر">
+</div>
+</section><section id="download">
+<div class="download">
+<h2>⬇️ دانلود بازی SUPER ALI</h2>
+<p>نسخه اندروید بازی را دریافت کنید!</p>
+<a href="SUPER-ALI.apk" download>
+⬇️ دانلود مستقیم بازی
+</a>
+</div>
+</section></main><footer>
+© 2026 SUPER ALI | ساخته شده توسط طاها آقایی ❤️
+</footer></body>
 </html>

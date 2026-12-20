@@ -3,228 +3,112 @@
 <html lang="fa" dir="rtl">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>SUPER ALI - بازی رسمی</title>
-
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ماریوی ایرانی | Iranian Mario</title>
 <style>
 *{box-sizing:border-box}
-html{scroll-behavior:smooth}
 body{
-margin:0;
-font-family:Tahoma,Arial;
-color:white;
-background:
-radial-gradient(circle at 10% 10%,#24c87955,transparent 30%),
-radial-gradient(circle at 90% 50%,#b5ff3550,transparent 30%),
-linear-gradient(140deg,#032c20,#087b45,#063c2c);
+ margin:0;
+ background:#080808;
+ color:white;
+ font-family:Tahoma,Arial;
 }
 header{
-background:#022b20eF;
-padding:18px;
-border-bottom:2px solid #65ff9a;
-position:sticky;
-top:0;
-z-index:10;
+ background:#111;
+ border-bottom:2px solid #d5a500;
+ padding:20px;
+ text-align:center;
 }
-nav{
-max-width:1100px;
-margin:auto;
-display:flex;
-align-items:center;
-justify-content:space-between;
-flex-wrap:wrap;
-gap:12px;
-}
-.logo{
-font-size:30px;
-font-weight:1000;
-font-style:italic;
-text-shadow:0 3px 8px #000;
-}
-.logo span{color:#ffe33c}
-nav a{
-color:white;
-text-decoration:none;
-margin:5px;
-font-size:14px;
-}
-nav a:hover{color:#ffe33c}
-.container{
-max-width:1100px;
-margin:auto;
-padding:20px;
-}
+header h1{color:#ffd700;margin:0}
 .hero{
-border:3px solid #6aff9d;
-border-radius:25px;
-overflow:hidden;
-box-shadow:0 10px 40px #001c11;
+ text-align:center;
+ padding:55px 15px;
+ background:linear-gradient(140deg,#171000,#080808,#302000);
 }
-.hero img{width:100%;display:block}
-.download{
-text-align:center;
-margin:25px auto;
-padding:30px 15px;
-max-width:650px;
-border:3px solid #baffb9;
-border-radius:25px;
-background:linear-gradient(135deg,#aaff40,#16db65,#00a85b);
-color:#06391e;
-box-shadow:0 10px 30px #001b12;
+.hero h2{
+ font-size:35px;
+ color:#ffd700;
 }
-.download h2{font-size:28px;margin:0 0 12px}
-.download p{font-weight:bold}
-.download a{
-display:inline-block;
-background:#034c2b;
-color:white;
-padding:17px 35px;
-border-radius:15px;
-text-decoration:none;
-font-size:20px;
-font-weight:bold;
-border:2px solid white;
-box-shadow:0 5px 15px #003d25;
+.hero p{color:#ddd;line-height:2}
+.game{
+ max-width:750px;
+ margin:25px auto;
+ padding:25px;
+ text-align:center;
+ background:#151515;
+ border:1px solid #b68b00;
+ border-radius:18px;
 }
-.download a:hover{
-background:#087d43;
-transform:scale(1.04);
+.game h2{color:#ffd700}
+.btn{
+ display:inline-block;
+ padding:14px 28px;
+ margin:10px;
+ background:linear-gradient(45deg,#a77b00,#ffdf40);
+ color:#111;
+ text-decoration:none;
+ border-radius:12px;
+ font-weight:bold;
 }
-h2.title{
-text-align:center;
-color:#d5ff54;
-margin:40px 0 22px;
-font-size:27px;
+.info{
+ max-width:750px;
+ margin:25px auto;
+ padding:25px;
+ line-height:2.2;
+ text-align:center;
 }
-.features{
-display:grid;
-grid-template-columns:repeat(4,1fr);
-gap:13px;
-}
-.feature{
-background:linear-gradient(145deg,#075a39,#043522);
-border:1px solid #63ff9c;
-border-radius:17px;
-padding:20px 8px;
-text-align:center;
-font-weight:bold;
-}
-.feature span{
-display:block;
-font-size:32px;
-margin-bottom:10px;
-}
-.gallery{
-display:grid;
-grid-template-columns:repeat(2,1fr);
-gap:16px;
-}
-.gallery img{
-width:100%;
-height:230px;
-object-fit:cover;
-border:3px solid #caffb2;
-border-radius:17px;
-box-shadow:0 8px 20px #001b12;
-}
-.about{
-background:linear-gradient(135deg,#03442c,#087b4a);
-border:2px solid #74ff9e;
-padding:25px;
-border-radius:22px;
-line-height:2.2;
-margin-top:20px;
-box-shadow:0 8px 25px #001b12;
-}
+.info h2{color:#ffd700}
 footer{
-margin-top:45px;
-padding:25px;
-text-align:center;
-background:#01271c;
-border-top:2px solid #55ff8b;
-color:#d8ffe3;
-}
-@media(max-width:650px){
-.features{grid-template-columns:repeat(2,1fr)}
-.gallery img{height:145px}
-.logo{font-size:23px}
-nav a{font-size:12px}
+ text-align:center;
+ padding:25px;
+ background:#111;
+ border-top:1px solid #b68b00;
+ color:#ccc;
 }
 </style>
 </head>
-
 <body>
 
 <header>
-<nav>
-<div class="logo">🎮 SUPER <span>ALI</span></div>
-<div>
-<a href="#home">خانه</a>
-<a href="#download">دانلود</a>
-<a href="#gallery">تصاویر</a>
-<a href="#about">درباره بازی</a>
-</div>
-</nav>
+<h1>🎮 IRANIAN MARIO</h1>
+<p>دنیای ماجراجویی ماریوی ایرانی</p>
 </header>
 
-<main class="container">
-
-<section class="hero" id="home">
-<img src="assets/hero.png" alt="SUPER ALI">
+<section class="hero">
+<h2>🇮🇷 ماریوی ایرانی</h2>
+<p>یک ماجراجویی جذاب و هیجان‌انگیز در دنیایی رنگارنگ!</p>
+<a class="btn" href="#download">⬇ دانلود بازی</a>
 </section>
 
-<!-- DOWNLOAD -->
-<section class="download" id="download">
-<h2>🎮 دانلود بازی SUPER ALI</h2>
-<p>آماده یک ماجراجویی هیجان‌انگیز هستی؟</p>
-<a href="https://github.com/efootball768900-rgb/SUPER-ALI/releases/download/v2.0.0/superali-v2.0.0-2.apk">
-⬇️ دانلود مستقیم بازی
+<section class="game">
+<h2>🎮 ماریوی ایرانی</h2>
+<p>نسخه جدید بازی ماریوی ایرانی</p>
+<a class="btn" href="#download">📥 دریافت بازی</a>
+</section>
+
+<section class="info">
+<h2>⭐ درباره بازی</h2>
+<p>
+به دنیای ماریوی ایرانی خوش آمدید!
+در این بازی وارد ماجراجویی‌های جذاب می‌شوید،
+از موانع عبور می‌کنید، سکه جمع می‌کنید
+و مراحل مختلف را پشت سر می‌گذارید.
+</p>
+</section>
+
+<section class="game" id="download">
+<h2>📲 دانلود ماریوی ایرانی</h2>
+<p>برای دریافت بازی روی دکمه زیر بزنید.</p>
+<a class="btn" href="MARIO-IRANI.apk" download>
+⬇ دانلود مستقیم بازی
 </a>
+<p>نسخه اندروید</p>
 </section>
-
-<!-- FEATURES -->
-<h2 class="title">⭐ ویژگی های بازی</h2>
-
-<section class="features">
-<div class="feature"><span>🎮</span>گیم پلی جذاب</div>
-<div class="feature"><span>👾</span>دشمنان هیجان انگیز</div>
-<div class="feature"><span>🪙</span>جمع آوری سکه</div>
-<div class="feature"><span>🌍</span>محیط های متنوع</div>
-</section>
-
-<!-- GALLERY -->
-<section id="gallery">
-<h2 class="title">📸 تصاویر بازی</h2>
-<div class="gallery">
-<img src="assets/gallery-jungle.webp" alt="جنگل">
-<img src="assets/gallery-castle.webp" alt="قلعه">
-<img src="assets/gallery-cave.webp" alt="غار">
-<img src="assets/gallery-boss.webp" alt="غول آخر">
-</div>
-</section>
-
-<!-- ABOUT -->
-<section id="about">
-<h2 class="title">👑 درباره بازی</h2>
-<div class="about">
-<h3>به دنیای SUPER ALI خوش آمدید!</h3>
-سوپر علی یک بازی ماجراجویی دوبعدی است که در آن
-باید از موانع عبور کنید، سکه جمع کنید و با دشمنان
-مبارزه کنید.
-<br>
-با پیشروی در بازی، ماجراجویی های جدیدی در انتظارتان است.
-آماده ای قهرمان این دنیا بشی؟
-</div>
-</section>
-
-</main>
 
 <footer>
-🎮 SUPER ALI
-<br><br>
-سازنده: طاها آقایی ❤️
-<br><br>
-© 2026 تمامی حقوق محفوظ است.
+سازنده: طاها آقایی
+<br>
+© 2026 Iranian Mario
 </footer>
 
 </body>

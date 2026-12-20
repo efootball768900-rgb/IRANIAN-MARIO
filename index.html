@@ -5,69 +5,192 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>SUPER ALI</title>
+
 <style>
 *{box-sizing:border-box}
 body{
-  margin:0;
-  min-height:100vh;
-  background:linear-gradient(135deg,#07152f,#102d59,#050b19);
-  color:white;
-  font-family:Arial,sans-serif;
-  display:flex;
-  flex-direction:column;
-  align-items:center;
-  text-align:center;
+ margin:0;
+ background:#080d20;
+ color:white;
+ font-family:Tahoma,Arial;
+ text-align:center;
 }
-.download{
-  position:absolute;
-  top:20px;
-  left:20px;
-  width:55px;
-  height:55px;
-  background:#ffd500;
-  border-radius:15px;
-  display:flex;
-  align-items:center;
-  justify-content:center;
-  box-shadow:0 0 18px #ffd50088;
+header{
+ padding:35px 15px;
+ background:linear-gradient(135deg,#102d70,#087cba);
 }
-.download svg{width:32px;height:32px;fill:#102044}
 h1{
-  margin-top:140px;
-  font-size:clamp(42px,10vw,75px);
-  letter-spacing:4px;
-  color:#fff;
-  text-shadow:0 0 25px #168cff;
+ font-size:42px;
+ color:#ffdc27;
+ margin:10px;
 }
-.soon{
-  margin-top:35px;
-  color:#ffd500;
-  font-size:40px;
-  font-weight:bold;
-  text-shadow:0 0 20px #ffd500;
+nav{padding:18px}
+button{
+ background:#ffdb27;
+ color:#10152c;
+ border:0;
+ padding:13px 23px;
+ border-radius:12px;
+ font-size:16px;
+ font-weight:bold;
+ cursor:pointer;
+ margin:5px;
 }
-p{color:#cbd9f5;font-size:18px}
+section{
+ margin:20px auto;
+ padding:25px 18px;
+ max-width:750px;
+ background:#131e3b;
+ border:1px solid #263d70;
+ border-radius:18px;
+}
+h2{color:#ffdc27}
+p{line-height:2}
+.timer{
+ display:flex;
+ justify-content:center;
+ gap:12px;
+ flex-wrap:wrap;
+ direction:rtl;
+}
+.time{
+ background:#07142f;
+ padding:15px;
+ border-radius:12px;
+ min-width:75px;
+}
+.number{
+ font-size:30px;
+ color:#ffdb27;
+ font-weight:bold;
+}
+.hidden{display:none}
 footer{
-  margin-top:auto;
-  padding:30px 10px 20px;
-  color:#fff;
-  font-size:16px;
+ padding:30px;
+ color:#aab8d5;
 }
 </style>
 </head>
+
 <body>
 
-<a class="download" href="Super%20ali.html" download aria-label="دانلود بازی">
-<svg viewBox="0 0 24 24">
-<path d="M5 20h14v-2H5v2zM19 9h-4V3H9v6H5l7 7 7-7z"/>
-</svg>
-</a>
-
+<header>
 <h1>SUPER ALI</h1>
-<div class="soon">به‌زودی</div>
-<p>منتظر یک ماجراجویی بزرگ باشید!</p>
+<p>ماجراجویی بزرگ علی از اینجا شروع می‌شود!</p>
+</header>
 
-<footer>سازنده: طاها آقایی</footer>
+<nav>
+<button onclick="showAbout()">درباره بازی</button>
+<button onclick="showHome()">صفحه اصلی</button>
+</nav>
+
+<main id="home">
+
+<section>
+<h2>🔥 به زودی!</h2>
+<p>قهرمان آلی‌لند در راه است...</p>
+<h2>شمارش معکوس انتشار</h2>
+
+<div class="timer">
+ <div class="time"><div class="number" id="days">20</div>روز</div>
+ <div class="time"><div class="number" id="hours">00</div>ساعت</div>
+ <div class="time"><div class="number" id="minutes">00</div>دقیقه</div>
+ <div class="time"><div class="number" id="seconds">00</div>ثانیه</div>
+</div>
+</section>
+
+<section>
+<h2>🎮 SUPER ALI</h2>
+<p>یک ماجراجویی هیجان‌انگیز با قهرمانی به نام علی!</p>
+</section>
+
+</main>
+
+<main id="about" class="hidden">
+
+<section>
+<h2>📖 داستان SUPER ALI</h2>
+<p>
+در سرزمینی زیبا به نام آلی‌لند، ناگهان موجودات تاریکی
+ظاهر می‌شوند و آرامش شهر را از بین می‌برند.
+</p>
+<p>
+علی، قهرمان شجاع داستان، تصمیم می‌گیرد سرزمینش را نجات دهد.
+او باید از جنگل‌های اسرارآمیز، کوهستان‌های خطرناک
+و قلعه تاریکی عبور کند.
+</p>
+<p>
+در این مسیر سکه جمع می‌کند، از موانع می‌پرد
+و با غول تاریکی روبه‌رو می‌شود.
+آیا علی می‌تواند قهرمان آلی‌لند شود؟
+</p>
+</section>
+
+<section>
+<h2>⚡ سبک بازی</h2>
+<p>ماجراجویی، سکوبازی، پرش و عبور از مراحل هیجان‌انگیز</p>
+<p>گرافیک دوبعدی رنگارنگ و محیط‌های متنوع</p>
+</section>
+
+<section>
+<h2>👾 موجودات بازی</h2>
+<p>🟢 اسلایم سبز: موجود کوچک و سریع</p>
+<p>🪨 هیولای سنگی: دشمن قدرتمند کوهستان</p>
+<p>🤖 ربات نگهبان: محافظ مسیرهای مخفی</p>
+<p>👹 غول تاریکی: رئیس نهایی بازی</p>
+</section>
+
+<section>
+<h2>🦸 قهرمان بازی</h2>
+<p>علی؛ قهرمانی شجاع که برای نجات آلی‌لند تلاش می‌کند.</p>
+</section>
+
+</main>
+
+<footer>
+سازنده: طاها آقایی<br>
+© 2026 SUPER ALI
+</footer>
+
+<script>
+function showAbout(){
+ document.getElementById("home").classList.add("hidden");
+ document.getElementById("about").classList.remove("hidden");
+ window.scrollTo(0,0);
+}
+function showHome(){
+ document.getElementById("about").classList.add("hidden");
+ document.getElementById("home").classList.remove("hidden");
+ window.scrollTo(0,0);
+}
+
+// شمارش معکوس ۲۰ روزه
+const endDate = new Date();
+endDate.setDate(endDate.getDate()+20);
+
+function updateTimer(){
+ const diff=endDate.getTime()-Date.now();
+
+ if(diff<=0){
+  document.querySelector(".timer").innerHTML="🔥 زمان انتشار فرا رسید!";
+  return;
+ }
+
+ document.getElementById("days").textContent=
+ Math.floor(diff/86400000);
+
+ document.getElementById("hours").textContent=
+ Math.floor(diff%86400000/3600000);
+
+ document.getElementById("minutes").textContent=
+ Math.floor(diff%3600000/60000);
+
+ document.getElementById("seconds").textContent=
+ Math.floor(diff%60000/1000);
+}
+updateTimer();
+setInterval(updateTimer,1000);
+</script>
 
 </body>
 </html>

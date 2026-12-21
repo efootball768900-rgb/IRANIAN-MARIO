@@ -1,118 +1,210 @@
-
 <!DOCTYPE html>
 <html lang="fa" dir="rtl">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>ماریوی ایرانی | Iranian Mario</title>
+
+<title>ماریوی ایرانی | بازی ایرانی</title>
+
 <style>
-*{box-sizing:border-box}
-body{
- margin:0;
- background:#080808;
- color:white;
- font-family:Tahoma,Arial;
+* {
+    box-sizing: border-box;
 }
-header{
- background:#111;
- border-bottom:2px solid #d5a500;
- padding:20px;
- text-align:center;
+
+body {
+    margin: 0;
+    font-family: Tahoma, Arial;
+    background: #07150e;
+    color: white;
 }
-header h1{color:#ffd700;margin:0}
-.hero{
- text-align:center;
- padding:55px 15px;
- background:linear-gradient(140deg,#171000,#080808,#302000);
+
+header {
+    background: linear-gradient(90deg,#087a35,#ffffff,#d71920);
+    padding: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: #111;
+    border-bottom: 3px solid #fff;
 }
-.hero h2{
- font-size:35px;
- color:#ffd700;
+
+.logo {
+    font-size: 35px;
 }
-.hero p{color:#ddd;line-height:2}
-.game{
- max-width:750px;
- margin:25px auto;
- padding:25px;
- text-align:center;
- background:#151515;
- border:1px solid #b68b00;
- border-radius:18px;
+
+header h2 {
+    font-size: 20px;
+    margin: 0;
 }
-.game h2{color:#ffd700}
-.btn{
- display:inline-block;
- padding:14px 28px;
- margin:10px;
- background:linear-gradient(45deg,#a77b00,#ffdf40);
- color:#111;
- text-decoration:none;
- border-radius:12px;
- font-weight:bold;
+
+.hero {
+    text-align: center;
+    padding: 45px 15px;
+    background:
+    linear-gradient(135deg,rgba(0,130,55,.85),
+    rgba(0,0,0,.8),rgba(210,20,35,.85));
 }
-.info{
- max-width:750px;
- margin:25px auto;
- padding:25px;
- line-height:2.2;
- text-align:center;
+
+.hero h1 {
+    font-size: 42px;
+    color: #fff;
+    text-shadow: 0 0 15px #00ff75;
 }
-.info h2{color:#ffd700}
-footer{
- text-align:center;
- padding:25px;
- background:#111;
- border-top:1px solid #b68b00;
- color:#ccc;
+
+.hero p {
+    font-size: 16px;
+    line-height: 2;
+}
+
+.game-image {
+    width: 90%;
+    max-width: 650px;
+    border: 4px solid white;
+    border-radius: 18px;
+    box-shadow: 0 0 25px #00ff75;
+    margin-top: 20px;
+}
+
+.download {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 17px 55px;
+    background: linear-gradient(90deg,#00a844,#087a35);
+    color: white;
+    text-decoration: none;
+    font-size: 23px;
+    font-weight: bold;
+    border-radius: 50px;
+    border: 3px solid white;
+    box-shadow: 0 0 20px #00ff75;
+    transition: .3s;
+}
+
+.download:hover {
+    transform: scale(1.07);
+    background: #d71920;
+}
+
+.section {
+    padding: 35px 15px;
+    text-align: center;
+}
+
+.section h2 {
+    color: #00ed70;
+    font-size: 27px;
+}
+
+.features {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(140px,1fr));
+    gap: 15px;
+    max-width: 950px;
+    margin: auto;
+}
+
+.box {
+    background: linear-gradient(145deg,#123c25,#171717);
+    padding: 25px 10px;
+    border-radius: 15px;
+    border: 2px solid #00a844;
+    font-size: 16px;
+}
+
+.box span {
+    display: block;
+    font-size: 35px;
+    margin-bottom: 10px;
+}
+
+footer {
+    background: linear-gradient(90deg,#087a35,#111,#d71920);
+    text-align: center;
+    padding: 25px;
+    margin-top: 30px;
+    font-size: 13px;
 }
 </style>
 </head>
+
 <body>
 
 <header>
-<h1>🎮 IRANIAN MARIO</h1>
-<p>دنیای ماجراجویی ماریوی ایرانی</p>
+    <div class="logo">🎮</div>
+    <h2>ماریوی ایرانی 🇮🇷</h2>
+    <div>🇮🇷</div>
 </header>
 
 <section class="hero">
-<h2>🇮🇷 ماریوی ایرانی</h2>
-<p>یک ماجراجویی جذاب و هیجان‌انگیز در دنیایی رنگارنگ!</p>
-<a class="btn" href="#download">⬇ دانلود بازی</a>
+
+    <h1>ماریوی ایرانی</h1>
+
+    <p>
+        آماده یک ماجراجویی هیجان‌انگیز هستی؟
+        <br>
+        وارد دنیای ماریوی ایرانی شو!
+    </p>
+
+    <img src="gameplay3.webp"
+    class="game-image"
+    alt="تصویر بازی ماریوی ایرانی">
+
+    <br>
+
+    <a href="game.apk" class="download" download>
+        ⬇️ دانلود بازی
+    </a>
+
 </section>
 
-<section class="game">
-<h2>🎮 ماریوی ایرانی</h2>
-<p>نسخه جدید بازی ماریوی ایرانی</p>
-<a class="btn" href="#download">📥 دریافت بازی</a>
+<section class="section">
+
+    <h2>🎮 درباره بازی</h2>
+
+    <p style="line-height:2">
+        ماریوی ایرانی یک بازی جذاب و سرگرم‌کننده
+        در سبک ماجراجویی و سکوبازی است.
+        <br>
+        از موانع عبور کن، سکه جمع کن و مراحل
+        مختلف را پشت سر بگذار!
+    </p>
+
 </section>
 
-<section class="info">
-<h2>⭐ درباره بازی</h2>
-<p>
-به دنیای ماریوی ایرانی خوش آمدید!
-در این بازی وارد ماجراجویی‌های جذاب می‌شوید،
-از موانع عبور می‌کنید، سکه جمع می‌کنید
-و مراحل مختلف را پشت سر می‌گذارید.
-</p>
-</section>
+<section class="section">
 
-<section class="game" id="download">
-<h2>📲 دانلود ماریوی ایرانی</h2>
-<p>برای دریافت بازی روی دکمه زیر بزنید.</p>
+    <h2>⭐ ویژگی‌های بازی</h2>
 
-<a class="btn"
-href="iranianmario-v1.0.0-1%20%281%29.apk"
-download>
-⬇ دانلود مستقیم بازی
-</a>
+    <div class="features">
 
-<p>نسخه اندروید</p>
+        <div class="box">
+            <span>🎮</span>
+            کنترل آسان
+        </div>
+
+        <div class="box">
+            <span>⭐</span>
+            مراحل متنوع
+        </div>
+
+        <div class="box">
+            <span>🪙</span>
+            جمع‌آوری سکه
+        </div>
+
+        <div class="box">
+            <span>🏆</span>
+            ماجراجویی جذاب
+        </div>
+
+    </div>
+
 </section>
 
 <footer>
-سازنده: طاها آقایی
-<br>
-© 2026 Iranian Mario
+    ساخته شده با ❤️ در ایران 🇮🇷
+    <br><br>
+    © 2026 تمام حقوق محفوظ است.
 </footer>
 
 </body>
